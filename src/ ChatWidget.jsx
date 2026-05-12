@@ -285,9 +285,12 @@ export default function ChatWidget() {
                                     </svg>
                                 </button>
                             </div>
-                            <a href="https://www.quikrai.us/" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none' }}>
-                                <div className="powered-by">Powered by Quikr AI</div>
-                            </a>
+                            <div className="cw-powered">
+                                Powered by{" "}
+                                <a className="cw-powered-link" href="https://www.letshab.com/" target="_blank" rel="noopener noreferrer">
+                                    Let's HAB
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>

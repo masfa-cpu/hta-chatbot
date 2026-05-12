@@ -520,7 +520,7 @@
     transform: scale(1.1);
 }
 
-.powered-by {
+.cw-powered {
     text-align: center;
     margin-top: 10px;
     font-size: 12px;
@@ -529,10 +529,15 @@
     font-weight: 500;
 }
 
-.powered-by:hover {
+.cw-powered:hover {
     opacity: 0.85;
     color: #C0581C;
     transition: all 0.3s ease;
+}
+
+.cw-powered-link {
+    color: inherit;
+    text-decoration: underline;
 }
 
 /* ═══════════════════════════════════════════════════════════
