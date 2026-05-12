@@ -2,7 +2,7 @@
   "use strict";
 
   // ─── CONFIG ───
-  var WIDGET_URL = "https://hta-chatbot.vercel.app";
+  var WIDGET_URL = "https://hta-chatbot-ten.vercel.app";
   var BUTTON_SIZE = 70;
   var BUTTON_MARGIN = 24;
   var CHAT_WIDTH = 420;
